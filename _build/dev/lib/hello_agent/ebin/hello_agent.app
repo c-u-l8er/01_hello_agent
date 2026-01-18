@@ -1,0 +1,1 @@
+{application,hello_agent,[{modules,['Elixir.HelloAgent.Agent','Elixir.HelloAgent.Manifest','Elixir.HelloAgent.Protocol','Elixir.HelloAgent.Tools','Elixir.HelloAgent.UUID','Elixir.Mix.Tasks.Opensentience.Agent']},{optional_applications,[]},{applications,[kernel,stdlib,elixir,logger,jason]},{description,"hello_agent"},{registered,[]},{vsn,"0.1.0"}]}.

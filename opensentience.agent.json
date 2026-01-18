@@ -1,0 +1,20 @@
+{
+  "manifest_version": 1,
+  "id": "com.example.hello_agent",
+  "name": "Hello Agent (Example)",
+  "version": "0.1.0",
+  "description": "Minimal OpenSentience Agent example: handshake + tool registration + one tool.",
+  "source": {
+    "git_url": "file:///home/travis/Projects/01_hello_agent"
+  },
+  "entrypoint": { "type": "mix_task", "value": "opensentience.agent" },
+  "capabilities": ["tools"],
+  "permissions": [],
+  "tool_summary": [
+    {
+      "tool_id": "com.example.hello_agent/hello",
+      "description": "Return a friendly greeting.",
+      "side_effects": false
+    }
+  ]
+}
